@@ -1,6 +1,13 @@
-[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/azbuilder-mcp-server-terrakube-badge.png)](https://mseep.ai/app/azbuilder-mcp-server-terrakube)
+# Terrakube MCP Server (Deprecated)
 
-# Terrakube MCP Server
+> [!WARNING]
+> This standalone MCP server is deprecated. We plan to archive this repository.
+>
+> For read-only access, use the MCP server built into the Terrakube API. Follow the [MCP setup guide](https://github.com/terrakube-io/terrakube/blob/main/docs/ops/mcp.md) to enable it and connect your client.
+>
+> The built-in server does **not** support creating, updating, or deleting resources. If your workflows use those operations, review them before switching.
+
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/azbuilder-mcp-server-terrakube-badge.png)](https://mseep.ai/app/azbuilder-mcp-server-terrakube)
 
 [![smithery badge](https://smithery.ai/badge/@AzBuilder/mcp-server-terrakube)](https://smithery.ai/server/@AzBuilder/mcp-server-terrakube)
 <br/>
